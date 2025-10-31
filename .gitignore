@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.ipch
+*.obj
+*.pdb
+*.exe
+*.dll
+*.log
+*.tlog
+*.cache
+*.db
+*.opendb
+
+# Build folders
+x64/
+Debug/
+Release/
+bin/
+obj/
